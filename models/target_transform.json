@@ -1,0 +1,8 @@
+{
+  "target": {
+    "log": true,
+    "winsorize": true,
+    "winsor_lower_pct": 0.5,
+    "winsor_upper_pct": 99.5
+  }
+}

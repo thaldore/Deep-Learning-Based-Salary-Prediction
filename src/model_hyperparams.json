@@ -1,0 +1,16 @@
+{
+    "hidden_layers": [32,64,128,256,512,1024,2048],
+    "dropout": 0.2,
+    "l2_reg": 0.0005,
+    "learning_rate": 0.0005,
+    "batch_size": 128,
+    "epochs": 150,
+    "early_stopping_patience": 20,
+    "reduce_lr_patience": 5,
+    "reduce_lr_factor": 0.5,
+    "train_size": 0.8,
+    "test_size": 0.1,
+    "val_size": 0.1,
+    "encoding_type": "onehot",
+    "scaler_type": "standard"
+}

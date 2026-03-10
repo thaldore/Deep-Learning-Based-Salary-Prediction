@@ -1,0 +1,12 @@
+[
+  {"Age":37,"Gender":"Female","Education Level":"Master's","Job Title":"marketing manager","Years of Experience":10.0,"Salary":101767.69},
+  {"Age":31,"Gender":"Male","Education Level":"Bachelor's","Job Title":"product manager","Years of Experience":7.0,"Salary":128190.73},
+  {"Age":30,"Gender":"Male","Education Level":"Master's","Job Title":"web developer","Years of Experience":4.0,"Salary":70028.5},
+  {"Age":28,"Gender":"Female","Education Level":"Bachelor's","Job Title":"junior software engineerineer","Years of Experience":2.0,"Salary":46048.08},
+  {"Age":27,"Gender":"Male","Education Level":"Bachelor's","Job Title":"front end developer","Years of Experience":3.0,"Salary":78805.43},
+  {"Age":32,"Gender":"Male","Education Level":"Bachelor's","Job Title":"software developer","Years of Experience":7.0,"Salary":88354.96},
+  {"Age":29,"Gender":"Female","Education Level":"Bachelor's","Job Title":"software engineerineer","Years of Experience":3.0,"Salary":70589.68},
+  {"Age":29,"Gender":"Male","Education Level":"Bachelor's","Job Title":"digital marketing specialist","Years of Experience":3.0,"Salary":59189.79},
+  {"Age":30,"Gender":"Male","Education Level":"High School","Job Title":"junior sales associate","Years of Experience":1.0,"Salary":24495.89},
+  {"Age":36,"Gender":"Female","Education Level":"Master's","Job Title":"product manager","Years of Experience":12.0,"Salary":181779.16}
+]
